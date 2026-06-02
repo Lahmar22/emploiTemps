@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<element>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="https://jakarta.ee/xml/ns/jakartaee" xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd" version="6.0">
+  <display-name>emploi</display-name>
+  
+  <!-- Welcome file -->
+  <welcome-file-list>
+    <welcome-file>index.jsp</welcome-file>
+  </welcome-file-list>
+
+  
+  <servlet>
+    <servlet-name>Login</servlet-name>
+    <servlet-class>controller.Login</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>Login</servlet-name>
+    <url-pattern>/Login</url-pattern>
+  </servlet-mapping>
+  
+  <servlet>
+    <servlet-name>Logout</servlet-name>
+    <servlet-class>controller.Logout</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>Logout</servlet-name>
+    <url-pattern>/Logout</url-pattern>
+  </servlet-mapping>
+
+  <!-- AjouterEnseignant -->
+  <servlet>
+    <servlet-name>AjouterEnseignant</servlet-name>
+    <servlet-class>controller.AjouterEnseignant</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>AjouterEnseignant</servlet-name>
+    <url-pattern>/AjouterEnseignant</url-pattern>
+  </servlet-mapping>
+  
+  <!-- ModifierEnseignant Servlet -->
+  <servlet>
+    <servlet-name>ModifierEnseignant</servlet-name>
+    <servlet-class>controller.ModifierEnseignant</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>ModifierEnseignant</servlet-name>
+    <url-pattern>/ModifierEnseignant</url-pattern>
+  </servlet-mapping>
+  
+  <!-- SupprimerEnseignant Servlet -->
+  <servlet>
+    <servlet-name>SupprimerEnseignant</servlet-name>
+    <servlet-class>controller.SupprimerEnseignant</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>SupprimerEnseignant</servlet-name>
+    <url-pattern>/SupprimerEnseignant</url-pattern>
+  </servlet-mapping>
+  
+  <!-- AjouterSalle Servlet -->
+  <servlet>
+    <servlet-name>AjouterSalle</servlet-name>
+    <servlet-class>controller.AjouterSalle</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>AjouterSalle</servlet-name>
+    <url-pattern>/AjouterSalle</url-pattern>
+  </servlet-mapping>
+  
+  <!-- ModifierSalle Servlet -->
+  <servlet>
+    <servlet-name>ModifierSalle</servlet-name>
+    <servlet-class>controller.ModifierSalle</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>ModifierSalle</servlet-name>
+    <url-pattern>/ModifierSalle</url-pattern>
+  </servlet-mapping>
+  
+  <!-- SupprimerSalle Servlet -->
+  <servlet>
+    <servlet-name>SupprimerSalle</servlet-name>
+    <servlet-class>controller.SupprimerSalle</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>SupprimerSalle</servlet-name>
+    <url-pattern>/SupprimerSalle</url-pattern>
+  </servlet-mapping>
+  
+  <!-- AjouterSeance Servlet -->
+  <servlet>
+    <servlet-name>AjouterSeance</servlet-name>
+    <servlet-class>controller.AjouterSeance</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>AjouterSeance</servlet-name>
+    <url-pattern>/AjouterSeance</url-pattern>
+  </servlet-mapping>
+  
+  <!-- ModifierSalle Servlet -->
+  <servlet>
+    <servlet-name>ModifierSeance</servlet-name>
+    <servlet-class>controller.ModifierSeance</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>ModifierSeance</servlet-name>
+    <url-pattern>/ModifierSeance</url-pattern>
+  </servlet-mapping>
+  
+  <!-- AjouterEmploi Servlet -->
+  <servlet>
+    <servlet-name>AjouterEmploi</servlet-name>
+    <servlet-class>controller.AjouterEmploi</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>AjouterEmploi</servlet-name>
+    <url-pattern>/AjouterEmploi</url-pattern>
+  </servlet-mapping>
+  
+  <!-- SupprimerSalle Servlet -->
+  <servlet>
+    <servlet-name>SupprimerSeance</servlet-name>
+    <servlet-class>controller.SupprimerSeance</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>SupprimerSeance</servlet-name>
+    <url-pattern>/SupprimerSeance</url-pattern>
+  </servlet-mapping>
+  
+  <!-- AjouterFiliere Servlet -->
+  <servlet>
+    <servlet-name>AjouterFiliere</servlet-name>
+    <servlet-class>controller.AjouterFiliere</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>AjouterFiliere</servlet-name>
+    <url-pattern>/AjouterFiliere</url-pattern>
+  </servlet-mapping>
+  
+  <!-- ModifierFiliere Servlet -->
+  <servlet>
+    <servlet-name>ModifierFiliere</servlet-name>
+    <servlet-class>controller.ModifierFiliere</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>ModifierFiliere</servlet-name>
+    <url-pattern>/ModifierFiliere</url-pattern>
+  </servlet-mapping>
+  
+  <!-- SupprimerFiliere Servlet -->
+  <servlet>
+    <servlet-name>SupprimerFiliere</servlet-name>
+    <servlet-class>controller.SupprimerFiliere</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>SupprimerFiliere</servlet-name>
+    <url-pattern>/SupprimerFiliere</url-pattern>
+  </servlet-mapping>
+  
+  <!-- AjouterModule Servlet -->
+  <servlet>
+    <servlet-name>AjouterModule</servlet-name>
+    <servlet-class>controller.AjouterModule</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>AjouterModule</servlet-name>
+    <url-pattern>/AjouterModule</url-pattern>
+  </servlet-mapping>
+  
+  <!-- Affectation module -->
+  
+  <servlet>
+    <servlet-name>AffecterModule</servlet-name>
+    <servlet-class>controller.AffecterModule</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>AffecterModule</servlet-name>
+    <url-pattern>/AffecterModule</url-pattern>
+  </servlet-mapping>
+  
+  <!-- ModifierModule Servlet -->
+  <servlet>
+    <servlet-name>ModifierModule</servlet-name>
+    <servlet-class>controller.ModifierModule</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>ModifierModule</servlet-name>
+    <url-pattern>/ModifierModule</url-pattern>
+  </servlet-mapping>
+  
+  <!-- SupprimerModule Servlet -->
+  <servlet>
+    <servlet-name>SupprimerModule</servlet-name>
+    <servlet-class>controller.SupprimerModule</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>SupprimerModule</servlet-name>
+    <url-pattern>/SupprimerModule</url-pattern>
+  </servlet-mapping>
+ 
+
+  <!-- ModifierPW Servlet -->
+  <servlet>
+    <servlet-name>ModifierPW</servlet-name>
+    <servlet-class>controller.ModifierPW</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>ModifierPW</servlet-name>
+    <url-pattern>/ModifierPW</url-pattern>
+  </servlet-mapping>
+  
+  <!-- AjouterAdmin Servlet -->
+  <servlet>
+    <servlet-name>AjouterAdmin</servlet-name>
+    <servlet-class>controller.AjouterAdmin</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>AjouterAdmin</servlet-name>
+    <url-pattern>/AjouterAdmin</url-pattern>
+  </servlet-mapping>
+  
+</web-app>
+</element>
